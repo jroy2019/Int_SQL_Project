@@ -70,5 +70,5 @@ Query: [3_retention_analysis.sql](/3_retention_analysis.sql)
 
 ## Technical Deatils
 - **Database:** PostgreSQL
-- **Analysis Tools:** PostgreSQL
+- **Analysis Tools:** PostgreSQL, DBeaver, PGAdmin
 - **Visualisation:** Claude
